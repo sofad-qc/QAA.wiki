@@ -6,4 +6,4 @@ S'il n'est pas possible d'ajouter une **section** nouveautés dans l'accueil, no
 
 ## Première occurrence d'une abréviation
 
-La <abbr title="Société de formation à distance">SOFAD</abbr> offre des cours en ligne.
+La <abbr title="Société de formation à distance">SOFAD</abbr> offre des cours en ligne. `<abbr title="Société de formation à distance">SOFAD</abbr>`

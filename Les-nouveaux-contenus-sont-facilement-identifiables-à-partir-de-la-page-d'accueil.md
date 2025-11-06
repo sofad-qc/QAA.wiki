@@ -1,1 +1,0 @@
-S'il n'est pas possible d'ajouter une <section> nouveautés dans l'accueil, nous pouvons recourrir à une identification sur un élément de menu en utilisant les badges de [Bootstrap](https://getbootstrap.com/docs/5.0/components/badge/) ou de [Tailwind](https://tailwindcss.com/plus/ui-blocks/application-ui/elements/badges).

@@ -1,4 +1,4 @@
-# Contenus
+# Règles relatives aux contenus
 
 ## Nouveaux contenus identifiables
 

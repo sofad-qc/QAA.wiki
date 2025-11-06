@@ -13,3 +13,10 @@ S'il n'est pas possible d'ajouter une **section** nouveautés dans l'accueil, no
 ## Première occurrence d'une abréviation
 
 La <abbr title="Société de formation à distance">SOFAD</abbr> offre des cours en ligne. `<abbr title="Société de formation à distance">SOFAD</abbr>`
+
+Cette règle vise à :
+
+- Faciliter la compréhension pour tous les utilisateurs, y compris ceux qui ne sont pas familiers avec le jargon.
+- Améliorer l’accessibilité, notamment pour les personnes en situation de handicap cognitif ou linguistique.
+- Optimiser le référencement (SEO) en rendant le contenu plus lisible pour les moteurs de recherche.
+- Permettre l’indexation automatique des sigles et acronymes. 
